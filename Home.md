@@ -34,7 +34,7 @@ Welcome to the HackBikeFrontend wiki!
 directory structure
 
 ```
-test/test.component.ts
+app/test/test.component.ts
      test.component.html
 ```
 
