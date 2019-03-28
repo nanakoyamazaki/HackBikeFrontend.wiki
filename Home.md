@@ -19,7 +19,7 @@ Welcome to the HackBikeFrontend wiki!
 2. push to git
 
 - fundamentals
-`git add`, `git commit`, `git push`
+`git add`, `git commit`, `git push`, `git pull`
 
 - other git commands
 `git status`, `git log`, `git branch`, `git rebase` `git checkout`, `git checkout -b`
