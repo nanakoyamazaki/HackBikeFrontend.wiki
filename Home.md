@@ -18,6 +18,8 @@ Welcome to the HackBikeFrontend wiki!
 
 2. push to git
 
+[git how to](http://fab.cba.mit.edu/classes/4.140/EECS/people/bzy/Git_tutorial_-_MAS.863.18.pdf)
+
 - fundamentals
 `git add`, `git commit`, `git push`, `git pull`
 
